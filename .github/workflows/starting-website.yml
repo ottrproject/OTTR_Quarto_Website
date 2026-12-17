@@ -7,7 +7,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  # Run cleaning process only if workflow is triggered by not being in the Template repo anymore
+  # Run cleaning process only if workflow is triggered by not being in the Template repo anymore; 
+  # Will only run on the first push to main event (avoids re-running in case someone leaves the PR open)
   template-cleanup:
     name: Template Cleanup
     runs-on: ubuntu-latest
@@ -75,18 +76,26 @@ jobs:
 ##### Filing issues!
 
       # Issue for what repository settings need to be set
-      - name: Module Setup - Infrastructure Settings
+      - name: Setup - Infrastructure Settings
         uses: peter-evans/create-issue-from-file@v6
         with:
-          title: Module Setup - Infrastructure Settings
+          title: Setup - Infrastructure Settings
           content-filepath: .github/automatic-issues/set-repo-settings.md
           labels: automated issue
           token: ${{secrets.GH_PAT}}
           
-      - name: Module Setup - Enroll for Updates
+      - name: Setup - Enroll for Updates
         uses: peter-evans/create-issue-from-file@v6
         with:
-          title: Module Setup - Enroll for Updates
+          title: Setup - Enroll for Updates
           content-filepath: .github/automatic-issues/update-enrollment.md
+          labels: automated issue
+          token: ${{secrets.GH_PAT}}
+          
+      - name: Setup - Content Updates
+        uses: peter-evans/create-issue-from-file@v6
+        with:
+          title: Setup - Content Updates
+          content-filepath: .github/automatic-issues/templates-to-edit.md
           labels: automated issue
           token: ${{secrets.GH_PAT}}
