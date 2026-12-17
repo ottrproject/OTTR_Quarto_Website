@@ -7,9 +7,6 @@ website:
   google-analytics: "G-XXXXXXXXX"
   navbar:
     left:
-    - text: ""
-      href: index.qmd
-      icon: fa-home
     - text: 1. Setup
       href: setup.qmd
     - text: 2. Hosting
