@@ -5,7 +5,7 @@
   - [ ] Go to `Settings` > `Pages`. Underneath `Source`, choose `main` for the branch and select the `docs` folder. Then click `Save`.  
   - [ ] Check `Enforce HTTPS`.
 &nbsp;
-- [ ] [Set branch protections settings](https://www.ottrproject.org/getting_started.html#8_Set_up_branch_rules).
+- [ ] [Set branch protections settings](https://www.ottrproject.org/setup.html#protect-branches).
   - [ ] `main` branch has been set up:
     - [ ] `Require pull request reviews before merging` box is checked.
     - [ ] `Require status checks to pass before merging` box is checked.
