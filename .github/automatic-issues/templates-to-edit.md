@@ -5,5 +5,4 @@ The following files should be edited as you are making your website.
 &nbsp;
 - [ ] `index.qmd` - `title:` should be updated.
 &nbsp;
-- [ ] `_quarto.yml`
-  - [ ] `title:` should be updated. 
+- [ ] `_quarto.yml` - `title:` should be updated. 
