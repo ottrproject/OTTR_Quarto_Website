@@ -13,5 +13,5 @@
   - [ ] You may need to add `jhudsl-robot` to the "Bypass list" at the top of the page, so it can run some of the workflows without a pull request. Click "+ Add bypass" and start typing the name to add. 
   - [ ] Click `Save` at the bottom of the page!
 &nbsp;
-- [ ] Google Analytics is set up.
-  - [ ] In the `_quarto.yml` file, replace "XXX" with the property code
+- [ ] [Google Analytics is set up](https://www.ottrproject.org/more_features_ganalytic.html). Follow directions for Quarto-based courses.
+  - [ ] In the `_quarto.yml` file, replace "XXX" with the property code.
