@@ -36,6 +36,7 @@ group:
       cansavvy/cansavvy_website
       ottrproject/metricminer-dashboard
       FredHutchGEMs/fh-gems-template
+      aigeneproject/aigeneproject.github.io
 ###ADD NEW REPO HERE following the format above#
 
 ### These are custom groups for syncing -- not all files needs to be synced # will update later
