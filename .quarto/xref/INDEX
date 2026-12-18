@@ -1,0 +1,23 @@
+{
+  "setup.qmd": {
+    "setup.html": "ed0a878c"
+  },
+  "editing.qmd": {
+    "editing.html": "7372be13"
+  },
+  "contact.qmd": {
+    "contact.html": "16d9c57a"
+  },
+  "style.qmd": {
+    "style.html": "d8ac5f9e"
+  },
+  "git_actions.qmd": {
+    "git_actions.html": "a2e9011d"
+  },
+  "index.qmd": {
+    "index.html": "2daeb7ac"
+  },
+  "hosting.qmd": {
+    "hosting.html": "d82124bf"
+  }
+}
